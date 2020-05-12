@@ -18,5 +18,3 @@ These are features that have been suggested by the community or that we see have
 # Needs Research
 
 These are seeds of ideas that require a little more research in order to develop into realizable features.
-
-* Snapshot view - how do we include a snapshots in the graph view without losing the ability to keep common nodes static between instances and projections
