@@ -1,4 +1,4 @@
-Communication between Sterling and an external tool such as Alloy or Forge is made possible using the [WebSockets API](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API). The model finding tool acts as the web server and Sterling acts as the client. Messages between the two are sent as strings, and this document defines how we encode various commands and data into the strings so that the client and server can understand each other.
+Communication between Sterling and a model finding tool such as Alloy or Forge is made possible using the [WebSockets API](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API). The model finding tool acts as the web server and Sterling acts as the client. Messages between the two are sent as strings, and this document defines how we encode various commands and data into the strings so that the client and server can understand each other.
 
 ## Sterling &#8594; Server
 
